@@ -6,7 +6,7 @@ Claude Desk 是一个面向 Windows 的独立桌面 AI 编程助手，基于 [De
 
 ## 下载与运行
 
-1. 打开右侧/上方的 **Releases**，下载最新的 `Claude-Desk-*-win-x64.zip`。
+1. 打开 [Releases](https://github.com/dabaimi-nice/claude-desk/releases) 页面，下载最新的 `Claude-Desk-*-win-x64.zip`。
 2. 解压到任意目录，双击 **`Claude Desk.exe`** 即可运行。
 3. 无需单独安装 Node.js、Electron 或 Claude Code，运行环境已打包在 Release 中。
 
